@@ -95,14 +95,21 @@
 
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr id="adaptive-resolution">
-              <td colspan="2" style="padding:16px;width:100%;vertical-align:middle">
-                <span class="papertitle">Adaptive Image Resolution for Efficient Vision-Language Model Inference</span>
+              <td style="padding:16px;width:20%;vertical-align:middle">
+                <div class="one">
+                  <a href="assets/images/projects/vlm-resolution-error-vs-fixability.png" target="_blank" rel="noopener noreferrer" aria-label="View the full-resolution comparison of error detection and resolution fixability">
+                    <img src="assets/images/projects/thumbnails/vlm-resolution-error-vs-fixability.png" width="160" height="160" loading="lazy" decoding="async" style="display:block;object-fit:contain;" alt="Examples and uncertainty histogram contrasting strong low-resolution error detection with weak resolution fixability prediction">
+                  </a>
+                </div>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle">
+                <span class="papertitle">Do Vision-Language Models Already Know When They Need More Pixels?</span>
                 <br>
                 <strong>Guanren Zhou</strong>, <a href="https://xiaoleic.github.io/" target="_blank" rel="noopener noreferrer">Xiaolei Chu</a>, <a href="https://ce.berkeley.edu/people/faculty/ziqiwang" target="_blank" rel="noopener noreferrer">Ziqi Wang</a>, <a href="https://stairlab.berkeley.edu/people/khalid-m-mosalam/" target="_blank" rel="noopener noreferrer">Khalid M. Mosalam</a>
                 <br>
-                <em>Manuscript in preparation</em>
+                <em>Under review</em>
                 <p>
-                  Paper and code coming soon.
+                  Across four VLMs and ten benchmarks, we separate error detection from fixability prediction against equal-cost random mixing: low-resolution signals flag wrong answers well, yet weakly predict which ones higher resolution fixes. Token-matched upsampling further recovers most text-rich fixes without finer native pixels, showing gains stem from detecting errors rather than knowing when more pixels help.
                 </p>
               </td>
             </tr>
